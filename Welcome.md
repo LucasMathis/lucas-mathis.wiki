@@ -1,0 +1,1 @@
+Welcome to the lucas-mathis wiki! The purpose for my project is to create a visually appealing portfolio website to display my past projects and skills for potential clients and employers.
